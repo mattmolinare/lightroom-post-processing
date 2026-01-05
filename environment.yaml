@@ -1,0 +1,10 @@
+name: lightroom-post-processing
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python
+  - pillow
+  - pre-commit
+  - identify
+  - pyinstaller
