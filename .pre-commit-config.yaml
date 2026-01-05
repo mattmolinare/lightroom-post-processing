@@ -1,0 +1,17 @@
+default_language_version:
+  python: python3.13
+repos:
+  - repo: https://github.com/psf/black-pre-commit-mirror
+    rev: 25.12.0
+    hooks:
+      - id: black
+  - repo: https://github.com/pycqa/isort
+    rev: 7.0.0
+    hooks:
+      - id: isort
+  - repo: https://github.com/opensource-nepal/commitlint
+    rev: v1.3.1
+    hooks:
+      - id: commitlint
+        stages:
+          - commit-msg
