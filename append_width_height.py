@@ -10,7 +10,7 @@ def main():
         with Image.open(path) as image:
             width, height = image.size
         root, ext = os.path.splitext(path)
-        os.rename(path, f"{root}_{width}x{height}{ext}")
+        os.replace(path, f"{root}_{width}x{height}{ext}")
 
 
 if __name__ == "__main__":
